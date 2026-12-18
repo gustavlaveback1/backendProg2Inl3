@@ -14,6 +14,7 @@ Maven: Maven Wrapper is included in the project, so a separate Maven installatio
 
 ------------------------
 Technologies and frameworks
+
 Kotlin: 2.2.21
 
 Spring Boot: 4.0.10
